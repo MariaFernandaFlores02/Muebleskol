@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Kolossos Furniture</string>
+    <string name="nav_for_you">For you</string>
+
+    <string name="nav_products">Products</string>
+    <string name="nav_about_us">Learn more</string>
+    <string name="menu_my_account">My Account</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_logout">Logout</string>
+
+    <string name="login_title">Login</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_remember">Remember me</string>
+    <string name="login_forgot_pass">Forgot your password?</string>
+    <string name="login_no_account">Don\'t have an account? Register</string>
+
+    <string name="register_title">Register</string>
+    <string name="register_name_hint">Enter your name</string>
+    <string name="register_email_hint">Enter your email</string>
+    <string name="register_pass_hint">Create a password</string>
+    <string name="register_confirm_hint">Confirm your password</string>
+    <string name="register_next">Next</string>
+    <string name="register_already_account">Already have an account? Login</string>
+
+    <string name="address_title">Shipping Address</string>
+    <string name="address_hint">Enter your address</string>
+    <string name="city_hint">Enter your city</string>
+    <string name="zip_hint">Zip Code</string>
+    <string name="payment_info_title">Payment Information</string>
+    <string name="card_number_hint">Card Number</string>
+    <string name="card_expiry_hint">MM/YY</string>
+    <string name="card_cvv_hint">CVV</string>
+    <string name="card_save_label">Save card</string>
+    <string name="btn_create_account">Create account</string>
+    <string name="add_other_payment">Add another payment method</string>
+
+    <string name="recover_pass_title">Recover Password</string>
+    <string name="recover_instruction">Enter your email to receive a verification code.</string>
+    <string name="recover_email_placeholder">email@example.com</string>
+    <string name="recover_btn_send">Send code</string>
+    <string name="recover_verify_title">Verify code</string>
+    <string name="recover_verify_btn">Verify</string>
+    <string name="recover_new_pass">New password</string>
+    <string name="recover_confirm_new_pass">Confirm password</string>
+    <string name="recover_reset_btn">Reset</string>
+
+    <string name="home_styles">Styles</string>
+    <string name="home_inspiration">Inspiration</string>
+    <string name="search_hint">Search in Kolossos...</string>
+    <string name="banner_living_room">Living Room</string>
+    <string name="banner_bedroom">Master Bedroom</string>
+    <string name="banner_kitchen">Kitchen</string>
+
+    <string name="profile_btn_back">Back</string>
+    <string name="profile_name_default">Full Name</string>
+    <string name="profile_email_default">hey@gmail.com</string>
+    <string name="profile_orders">My orders</string>
+    <string name="profile_orders_count">2</string>
+    <string name="profile_payments">Payment methods</string>
+    <string name="profile_addresses">Saved addresses</string>
+    <string name="profile_logout_btn">Logout</string>
+
+    <string name="orders_title">My Orders</string>
+    <string name="order_number">Order #</string>
+    <string name="order_status_preparing">Preparing shipment</string>
+    <string name="order_status_shipped">On the way</string>
+    <string name="order_status_delivered">Delivered</string>
+    <string name="order_arrival_estimated">Arrives on:</string>
+    <string name="order_carrier">Carrier:</string>
+    <string name="order_empty">No orders yet.</string>
+
+    <string name="about_title">About us</string>
+    <string name="about_history">Kolossos Furniture was born from the love of cozy spaces. Every piece is designed to create warm homes full of history.</string>
+    <string name="about_mission">Mission</string>
+    <string name="about_mission_desc">To create quality furniture with responsible materials.</string>
+    <string name="about_vision">Vision</string>
+    <string name="about_vision_desc">To be leaders in sustainable furniture nationwide.</string>
+    <string name="about_contact">Contact us</string>
+    <string name="about_phone">+52 8134114386</string>
+
+    <string name="config_notifications">Notifications</string>
+    <string name="config_dark_mode">Dark Mode</string>
+    <string name="config_language">Language</string>
+    <string name="config_privacy_policy">Privacy Policy</string>
+    <string name="config_terms_conditions">Terms &amp; Conditions</string>
+    <string name="config_select_language">Select Language</string>
+    <string name="config_help">Help</string>
+    <string name="config_contact_us">Contact Us</string>
+    <string name="config_share_app">Share Kolossos App</string>
+    <string name="config_delete_account">Delete Account</string>
+
+    <string name="help_title">Help Instructions</string>
+    <string name="help_instructions">Welcome to Kolossos. For technical assistance or order inquiries:\n\n• Use the contact button to call us directly.\n• In Settings you can customize your experience (language and dark mode).\n• Check your active orders in the My Account section.</string>
+    <string name="btn_close">Close</string>
+
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_content">At Kolossos, we protect your personal data. \n\n1. We collect contact info to manage your orders.\n2. Your banking details are encrypted and secure.\n3. We do not share your info with third parties without consent.\n\nBy using this app, you agree to the data processing according to local laws.</string>
+
+    <string name="terms_title">Terms and Conditions</string>
+    <string name="terms_content">
+    1. Acceptance: By using Kolossos, you agree to these terms.\n
+    2. Registration: You are responsible for your account security.\n
+    3. Pricing: All prices include VAT and are subject to change.\n
+    4. Payments: We accept credit/debit cards and secure methods.\n
+    5. Shipping: Delivery times vary based on location.\n
+    6. Warranty: Our furniture has a 1-year warranty for factory defects.\n
+    7. Cancellations: You have 24 hours to cancel an order at no cost.\n
+    8. Returns: Only accepted if the furniture is damaged upon receipt.\n
+    9. Intellectual Property: Furniture designs are exclusive to Kolossos.\n
+    10. Applicable Law: Any disputes will be resolved under local laws.
+</string>
+
+    <string name="contact_title">Contact Us</string>
+    <string name="contact_msg">How would you like to contact us?</string>
+    <string name="contact_whatsapp">WhatsApp</string>
+    <string name="contact_call">Phone Call</string>
+    <string name="whatsapp_message">Hello Kolossos, I would like more information about your furniture.</string>
+
+    <string name="share_title">Share Kolossos</string>
+    <string name="share_subject">Check out this amazing furniture store</string>
+    <string name="share_message">Hi! I recommend the Kolossos Furniture app. They have amazing designs for your home. Download it here: https://play.google.com/store/apps/details?id=com.example.muebleskolossos</string>
+
+    <string name="delete_account_title">Delete account?</string>
+    <string name="delete_account_msg">This action is irreversible. All your orders, addresses, and saved payment data will be deleted.</string>
+    <string name="btn_delete">Delete permanently</string>
+    <string name="account_deleted_toast">Your account has been deleted.</string>
+</resources>

@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">콜로소스 가구</string>
+
+    <string name="nav_for_you">당신을 위해</string>
+    <string name="nav_products">제품</string>
+    <string name="nav_about_us">더 알아보기</string>
+    <string name="menu_my_account">내 계정</string>
+    <string name="menu_settings">설정</string>
+    <string name="menu_logout">로그아웃</string>
+
+    <string name="login_title">로그인</string>
+    <string name="login_email">이메일</string>
+    <string name="login_password">비밀번호</string>
+    <string name="login_remember">로그인 정보 기억하기</string>
+    <string name="login_forgot_pass">비밀번호를 잊으셨나요?</string>
+    <string name="login_no_account">계정이 없으신가요? 회원가입</string>
+
+    <string name="register_title">회원가입</string>
+    <string name="register_name_hint">이름을 입력하세요</string>
+    <string name="register_email_hint">이메일 주소를 입력하세요</string>
+    <string name="register_pass_hint">비밀번호 생성</string>
+    <string name="register_confirm_hint">비밀번호 확인</string>
+    <string name="register_next">다음</string>
+    <string name="register_already_account">이미 계정이 있으신가요? 로그인</string>
+
+    <string name="address_title">배송지 주소</string>
+    <string name="address_hint">주소를 입력하세요</string>
+    <string name="city_hint">도시를 입력하세요</string>
+    <string name="zip_hint">우편번호</string>
+    <string name="payment_info_title">결제 정보</string>
+    <string name="card_number_hint">카드 번호</string>
+    <string name="card_expiry_hint">월/연도</string>
+    <string name="card_cvv_hint">CVV</string>
+    <string name="card_save_label">카드 저장</string>
+    <string name="btn_create_account">계정 생성</string>
+    <string name="add_other_payment">다른 결제 수단 추가</string>
+
+    <string name="recover_pass_title">비밀번호 찾기</string>
+    <string name="recover_instruction">인증 코드를 받을 이메일을 입력하세요.</string>
+    <string name="recover_email_placeholder">email@example.com</string>
+    <string name="recover_btn_send">코드 전송</string>
+    <string name="recover_verify_title">코드 확인</string>
+    <string name="recover_verify_btn">인증하기</string>
+    <string name="recover_new_pass">새 비밀번호</string>
+    <string name="recover_confirm_new_pass">비밀번호 확인</string>
+    <string name="recover_reset_btn">초기화</string>
+
+    <string name="home_styles">스타일</string>
+    <string name="home_inspiration">영감</string>
+    <string name="search_hint">검색...</string>
+    <string name="banner_living_room">거실</string>
+    <string name="banner_bedroom">안방</string>
+    <string name="banner_kitchen">주방</string>
+
+    <string name="profile_btn_back">뒤로</string>
+    <string name="profile_name_default">전체 이름</string>
+    <string name="profile_email_default">hey@gmail.com</string>
+    <string name="profile_orders">주문 내역</string>
+    <string name="profile_orders_count">2</string>
+    <string name="profile_payments">결제 수단</string>
+    <string name="profile_addresses">저장된 주소</string>
+    <string name="profile_logout_btn">로그아웃</string>
+
+    <string name="orders_title">내 주문 내역</string>
+    <string name="order_number">주문 번호 #</string>
+    <string name="order_status_preparing">배송 준비 중</string>
+    <string name="order_status_shipped">배송 중</string>
+    <string name="order_status_delivered">배송 완료</string>
+    <string name="order_arrival_estimated">도착 예정일:</string>
+    <string name="order_carrier">택배사:</string>
+    <string name="order_empty">주문 내역이 없습니다.</string>
+
+    <string name="about_title">회사 소개</string>
+    <string name="about_history">콜로소스 가구는 아늑한 공간에 대한 사랑에서 시작되었습니다.</string>
+    <string name="about_mission">미션</string>
+    <string name="about_mission_desc">책임 있는 소재로 품질 좋은 가구를 만듭니다.</string>
+    <string name="about_vision">비전</string>
+    <string name="about_vision_desc">전국 최고의 지속 가능한 가구 리더가 되는 것.</string>
+    <string name="about_contact">문의하기</string>
+    <string name="about_phone">+52 8134114386</string>
+
+    <string name="config_notifications">알림</string>
+    <string name="config_dark_mode">다크 모드</string>
+    <string name="config_language">언어</string>
+    <string name="config_privacy_policy">개인정보 처리방침</string>
+    <string name="config_terms_conditions">이용 약관</string>
+    <string name="config_select_language">언어 선택</string>
+    <string name="config_help">도움말</string>
+    <string name="config_contact_us">문의하기</string>
+    <string name="config_share_app">앱 공유하기</string>
+    <string name="config_delete_account">계정 삭제</string>
+
+    <string name="help_title">도움말 안내</string>
+    <string name="help_instructions">Kolossos에 오신 것을 환영합니다. 도움이 필요하신 경우:\n\n• 문의 버튼을 눌러 전화주세요.\n• 설정에서 언어와 테마를 변경할 수 있습니다.\n• 내 계정에서 주문 내역을 확인하세요.</string>
+    <string name="btn_close">닫기</string>
+
+    <string name="privacy_title">개인정보 처리방침</string>
+    <string name="privacy_content">Kolossos는 귀하의 개인 정보를 보호합니다. \n\n1. 주문 관리를 위해 연락처 정보를 수집합니다.\n2. 은행 정보는 암호화되어 안전합니다.\n3. 동의 없이 제3자에게 정보를 공유하지 않습니다.\n\n이 앱을 사용함으로써 귀하는 데이터 처리에 동의하게 됩니다.</string>
+
+    <string name="terms_title">이용 약관</string>
+    <string name="terms_content">
+    1. 수락: Kolossos를 사용함으로써 귀하는 이 약관에 동의하게 됩니다.\n
+    2. 등록: 귀하는 귀하의 계정 보안에 대한 책임이 있습니다.\n
+    3. 가격: 모든 가격에는 부가가치세가 포함되어 있으며 변경될 수 있습니다.\n
+    4. 결제: 신용/체크카드 및 안전한 결제 수단을 사용합니다.\n
+    5. 배송: 배송 기간은 지역에 따라 다를 수 있습니다.\n
+    6. 보증: 저희 가구는 제조 결함에 대해 1년 보증을 제공합니다.\n
+    7. 취소: 주문 후 24시간 이내에는 무료 취소가 가능합니다.\n
+    8. 반품: 수령 시 가구가 파손된 경우에만 허용됩니다.\n
+    9. 지적 재산권: 가구 디자인은 Kolossos의 독점 자산입니다.\n
+    10. 준거법: 모든 분쟁은 관련 지역 법률에 따라 해결됩니다.
+</string>
+
+    <string name="contact_title">문의하기</string>
+    <string name="contact_msg">어떤 방법으로 문의하시겠습니까?</string>
+    <string name="contact_whatsapp">WhatsApp (왓츠앱)</string>
+    <string name="contact_call">전화 걸기</string>
+    <string name="whatsapp_message">안녕하세요 Kolossos, 가구에 대한 자세한 정보를 받고 싶습니다.</string>
+
+    <string name="share_title">Kolossos 공유하기</string>
+    <string name="share_subject">이 멋진 가구점을 확인해 보세요</string>
+    <string name="share_message">안녕하세요! Kolossos 가구 앱을 추천합니다. 집에 어울리는 멋진 디자인이 많아요. 여기서 다운로드하세요: https://play.google.com/store/apps/details?id=com.example.muebleskolossos</string>
+
+    <string name="delete_account_title">계정을 삭제하시겠습니까?</string>
+    <string name="delete_account_msg">이 작업은 되돌릴 수 없습니다. 모든 주문 내역, 주소 및 저장된 결제 정보가 삭제됩니다.</string>
+    <string name="btn_delete">영구 삭제</string>
+    <string name="account_deleted_toast">계정이 삭제되었습니다.</string>
+</resources>

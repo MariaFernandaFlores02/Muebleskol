@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">Meubles Kolossos</string>
+
+    <string name="nav_for_you">Pour vous</string>
+    <string name="nav_products">Produits</string>
+    <string name="nav_about_us">En savoir plus</string>
+    <string name="menu_my_account">Mon Compte</string>
+    <string name="menu_settings">Paramètres</string>
+    <string name="menu_logout">Se déconnecter</string>
+
+    <string name="login_title">Connexion</string>
+    <string name="login_email">E-mail</string>
+    <string name="login_password">Mot de passe</string>
+    <string name="login_remember">Se souvenir de moi</string>
+    <string name="login_forgot_pass">Mot de passe oublié ?</string>
+    <string name="login_no_account">Pas de compte ? S\'inscrire</string>
+
+    <string name="register_title">S\'inscrire</string>
+    <string name="register_name_hint">Entrez votre nom</string>
+    <string name="register_email_hint">Entrez votre e-mail</string>
+    <string name="register_pass_hint">Créez un mot de passe</string>
+    <string name="register_confirm_hint">Confirmez le mot de passe</string>
+    <string name="register_next">Suivant</string>
+    <string name="register_already_account">Déjà un compte ? Connexion</string>
+
+    <string name="address_title">Adresse de livraison</string>
+    <string name="address_hint">Entrez votre adresse</string>
+    <string name="city_hint">Entrez votre ville</string>
+    <string name="zip_hint">Code postal</string>
+    <string name="payment_info_title">Informations de paiement</string>
+    <string name="card_number_hint">Numéro de carte</string>
+    <string name="card_expiry_hint">MM/AA</string>
+    <string name="card_cvv_hint">CVV</string>
+    <string name="card_save_label">Enregistrer la carte</string>
+    <string name="btn_create_account">Créer un compte</string>
+    <string name="add_other_payment">Ajouter une autre méthode</string>
+
+    <string name="recover_pass_title">Récupérer le mot de passe</string>
+    <string name="recover_instruction">Entrez votre e-mail pour recevoir un code.</string>
+    <string name="recover_email_placeholder">email@exemple.com</string>
+    <string name="recover_btn_send">Envoyer le code</string>
+    <string name="recover_verify_title">Vérifier le code</string>
+    <string name="recover_verify_btn">Vérifier</string>
+    <string name="recover_new_pass">Nouveau mot de passe</string>
+    <string name="recover_confirm_new_pass">Confirmer le mot de passe</string>
+    <string name="recover_reset_btn">Réinitialiser</string>
+
+    <string name="home_styles">Styles</string>
+    <string name="home_inspiration">Inspiration</string>
+    <string name="search_hint">Rechercher dans Kolossos...</string>
+    <string name="banner_living_room">Salon</string>
+    <string name="banner_bedroom">Chambre principale</string>
+    <string name="banner_kitchen">Cuisine</string>
+
+    <string name="profile_btn_back">Retour</string>
+    <string name="profile_name_default">Nom Complet</string>
+    <string name="profile_email_default">hey@gmail.com</string>
+    <string name="profile_orders">Mes commandes</string>
+    <string name="profile_orders_count">2</string>
+    <string name="profile_payments">Méthodes de paiement</string>
+    <string name="profile_addresses">Adresses enregistrées</string>
+    <string name="profile_logout_btn">Déconnexion</string>
+
+    <string name="orders_title">Mes Commandes</string>
+    <string name="order_number">Commande #</string>
+    <string name="order_status_preparing">Préparation de l\'envoi</string>
+    <string name="order_status_shipped">En cours de route</string>
+    <string name="order_status_delivered">Livré</string>
+    <string name="order_arrival_estimated">Arrivée le :</string>
+    <string name="order_carrier">Transporteur :</string>
+    <string name="order_empty">Aucune commande pour le moment.</string>
+
+    <string name="about_title">À propos</string>
+    <string name="about_history">Meubles Kolossos est né de l\'amour des espaces chaleureux.</string>
+    <string name="about_mission">Mission</string>
+    <string name="about_mission_desc">Créer des meubles de qualité avec des matériaux responsables.</string>
+    <string name="about_vision">Vision</string>
+    <string name="about_vision_desc">Être leader du meuble durable dans tout le pays.</string>
+    <string name="about_contact">Contactez-nous</string>
+    <string name="about_phone">+52 8134114386</string>
+
+    <string name="config_notifications">Notifications</string>
+    <string name="config_dark_mode">Mode sombre</string>
+    <string name="config_language">Langue</string>
+    <string name="config_privacy_policy">Politique de confidentialité</string>
+    <string name="config_terms_conditions">Conditions générales</string>
+    <string name="config_select_language">Choisir la langue</string>
+    <string name="config_help">Aide</string>
+    <string name="config_contact_us">Contactez-nous</string>
+    <string name="config_share_app">Partager l\'application</string>
+    <string name="config_delete_account">Supprimer le compte</string>
+
+    <string name="help_title">Instructions d\'aide</string>
+    <string name="help_instructions">Bienvenue chez Kolossos. Pour toute assistance :\n\n• Utilisez le bouton de contact pour nous appeler.\n• Personnalisez votre expérience dans les paramètres.\n• Consultez vos commandes dans Mon Compte.</string>
+    <string name="btn_close">Fermer</string>
+
+    <string name="privacy_title">Politique de Confidentialité</string>
+    <string name="privacy_content">Chez Kolossos, nous protégeons vos données. \n\n1. Nous collectons des infos pour gérer vos commandes.\n2. Vos données bancaires sont cryptées.\n3. Nous ne partageons pas vos infos sans consentement.\n\nEn utilisant cette app, vous acceptez le traitement des données.</string>
+
+    <string name="terms_title">Conditions Générales</string>
+    <string name="terms_content">
+    1. Acceptation: En utilisant Kolossos, vous acceptez ces conditions.\n
+    2. Inscription: Vous êtes responsable de la sécurité de votre compte.\n
+    3. Prix: Tous les prix incluent la TVA et sont sujets à changement.\n
+    4. Paiements: Nous acceptons les cartes et les méthodes sécurisées.\n
+    5. Expédition: Les délais de livraison varient selon l\'emplacement.\n
+    6. Garantie: Nos meubles ont une garantie d\'un an pour défauts de fabrication.\n
+    7. Annulations: Vous avez 24 heures pour annuler sans frais.\n
+    8. Retours: Acceptés uniquement si le meuble est endommagé à la réception.\n
+    9. Propriété Intellectuelle: Les designs sont exclusifs à Kolossos.\n
+    10. Loi Applicable: Tout litige sera réglé selon les lois locales.
+</string>
+
+    <string name="contact_title">Contactez-nous</string>
+    <string name="contact_msg">Comment préférez-vous nous contacter ?</string>
+    <string name="contact_whatsapp">WhatsApp</string>
+    <string name="contact_call">Appel téléphonique</string>
+    <string name="whatsapp_message">Bonjour Kolossos, je souhaiterais plus d\'informations sur vos meubles.</string>
+
+    <string name="share_title">Partager Kolossos</string>
+    <string name="share_subject">Découvrez ce magasin de meubles incroyable</string>
+    <string name="share_message">Salut ! Je vous recommande l\'application Meubles Kolossos. Ils ont des designs incroyables pour votre maison. Téléchargez-la ici : https://play.google.com/store/apps/details?id=com.example.muebleskolossos</string>
+
+    <string name="delete_account_title">Supprimer le compte ?</string>
+    <string name="delete_account_msg">Cette action est irréversible. Toutes vos commandes, adresses et données de paiement seront supprimées.</string>
+    <string name="btn_delete">Supprimer définitivement</string>
+    <string name="account_deleted_toast">Votre compte a été supprimé.</string>
+
+</resources>
